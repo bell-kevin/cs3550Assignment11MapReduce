@@ -1,6 +1,115 @@
 <a name="readme-top"></a>
 
-# 
+# Assignment 11 - Map Reduce
+
+Map Reduce - Use MapReduce to write the following queries. 
+
+    Find the total number of orders by each ship country. 
+    Find the total order amount by each ship country. 
+    Find the total number of customers served by each shipper. 
+    Find the average freight amount charged by each shipper. 
+
+Assignment 11: MapReduce		
+Assignment 11: MapReduce
+Criteria	Ratings	Pts
+1.1.1 Map function groups orders by ship country.
+	
+10 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 10 pts
+1.1.2 Reduce function finds the number of orders by country by using the length of the array. (or by any other method).
+	
+10 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 10 pts
+1.1.3 Combining map function, reduce function and producing desired output.
+	
+5 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 5 pts
+1.2.1 Map function groups orders/products by ship country.
+	
+10 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 10 pts
+1.2.2 Reduce function calculates the total order amount by each ship country.
+	
+10 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 10 pts
+1.2.3
+view longer description
+	
+5 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 5 pts
+1.3.1 Map function groups customers/orders by shipping company name or id.
+	
+10 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 10 pts
+1.3.2 Reduce function calculates total customers serviced by each shipper.
+	
+10 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 10 pts
+1.3.3. Combining map function, reduce function and producing desired outpu
+	
+5 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 5 pts
+1.4.1 Map function groups by shipping company name.
+	
+10 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 10 pts
+1.4.2 Reduce function finds average freight charged by each shipper.
+	
+10 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 10 pts
+1.4.3 Combining map function, reduce function and producing desired outpu
+	
+5 pts
+Full Marks
+0 pts
+No Marks
+	
+/ 5 pts
+Total Points: 0
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
